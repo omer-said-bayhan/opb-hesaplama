@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ağırlıklı Not Ortalaması</title>
+    <link rel="stylesheet" href="orthesapla.css" />
+</head>
+<body>
+    <h1>Not Ortalaması Hesaplama</h1>
+    
+    <input type="number" id="ders_sayisi" placeholder="toplam ders sayısı?">
+    <input type="number" id="ders_saati" placeholder="haftaloık ders sayısı">
+    <input type="number" id="sınıf_düzeyi" placeholder="sınıf düzeyi ">
+    <button onclick="alanlariOlustur()">Dersleri Ekle</button>
+
+    <div id="notlarContainer"></div>
+
+    <button onclick="ortalamaHesapla()">Ortalama Hesapla</button>
+    <p id="sonuc"></p>
+
+    <script src="ortalma.js"></script>
+</body>
+</html>
+

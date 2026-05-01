@@ -1,0 +1,188 @@
+/* Genel stil */
+
+
+/* Başlık */
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* Container ayarı */
+#notlarContainer {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+/* Ders grubu kartları */
+.ders-grup {
+    background: rgb(170, 62, 62);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Inputlar için ortak stil */
+.ders-grup input,
+#ders_sayisi {
+    flex: 1 1 180px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+    outline-offset: 2px;
+}
+
+/* Input focus efekti */
+.ders-grup input:focus,
+#ders_sayisi:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+
+.ders-grup input,
+#ders_saati {
+    flex: 1 1 180px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+    outline-offset: 2px;
+}
+
+/* Input focus efekti */
+.ders-grup input:focus,
+#ders_saati:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+
+
+.ders-grup input,
+#sınıf_düzeyi {
+    flex: 1 1 180px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+    outline-offset: 2px;
+}
+
+/* Input focus efekti */
+.ders-grup input:focus,
+#sınıf_düzeyi:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+
+
+
+
+
+/* Butonlar ortak stil */
+button {
+    display: block;
+    width: 220px;
+    margin: 15px auto;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Buton hover efekti */
+button:hover {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    box-shadow: 0 7px 20px rgba(37, 99, 235, 0.6);
+}
+
+/* Sonuç paragrafı */
+#sonuc {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px 25px;
+    background: #e0e7ff;
+    border-left: 6px solid #2563eb;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 10px;
+    color: #1e3a8a;
+    text-align: center;
+}
+
+/* Responsive küçük ekran için */
+@media (max-width: 640px) {
+    .ders-grup {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .ders-grup input {
+        flex: 1 1 100%;
+    }
+    button {
+        width: 100%;
+    }
+}
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #4ade80, #facc15, #f97316);
+  background-size: 1000% 1000%;
+  animation: gradientAnim 20s ease infinite;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@keyframes gradientAnim {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.input-container {
+  display: flex;
+  gap: 15px;             /* Inputlar arasına boşluk */
+  flex-wrap: wrap;       /* Küçük ekranda alt alta sarsın */
+  justify-content: center; /* Ortala */
+}
+
+/* Inputların genişliği */
+.input-container input {
+  flex: 1 1 150px;       /* Esnek, en az 150px genişlik */
+  padding: 12px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.input-container input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
